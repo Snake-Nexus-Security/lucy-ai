@@ -1,0 +1,3 @@
+# The supplied Python source imports Python standard-library and local project modules.
+# The separate voice environments and external runtime tools were not included.
+# See docs/SETUP.md. Do not infer dependency pins from this archive.
